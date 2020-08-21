@@ -1,6 +1,6 @@
 # Welcome to the new Southern CMS wiki
 
-For any questions regarding the CMS or this wiki contact alex@fullcomms.co.uk or clare@fullcomms.co.uk
+For any questions regarding the CMS or this wiki contact digitalteam@shgroup.org.uk
 
 ## What is this Wiki?
 
